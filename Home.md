@@ -25,7 +25,8 @@
 - データベース
   - Firestore
 - インフラ
-  - フロントエンド: Vercel
+  - Cloudflare
+  - さくらのクラウド
 
 ## 開発ツール
 - パッケージ管理: pnpm
